@@ -1,3 +1,7 @@
+langkah-langkah praktikum : 
+
+1. membuat codingan sepeti pada gambar-gambar di bawah ini
+
 ![C__xampp_htdocs_login-crud_app_Views_user_view_edit php (login-crud) - Sublime Text (UNREGISTERED) 16_07_2020 21_08_30](https://user-images.githubusercontent.com/62324818/87684007-f14e5880-c7ab-11ea-9820-f00b3d2a2e7e.png)
 
 ![C__xampp_htdocs_login-crud_app_Views_user_view_edit php (login-crud) - Sublime Text (UNREGISTERED) 16_07_2020 21_09_01](https://user-images.githubusercontent.com/62324818/87684020-f4494900-c7ab-11ea-94b1-c9f5c75b8955.png)
